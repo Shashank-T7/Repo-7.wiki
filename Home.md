@@ -70,7 +70,15 @@ A cost-effective, automated plucking bot designed for small-scale farmers. The b
 | 19 | Will the bot contain a grip to hold and pluck the fruit?                        | Yes                        |           | ✓        |            |
 | 20 | What will be the approximate price of the bot?                                  | Upto 5000                  |           |          | ✓          |
 
-### NEED STATEMENT
+## Objective
+
+There is a need for a fruit plucking bot which is automated, easily portable, has moderate movement speed, is made from eco-friendly materials, and has a facility to store collected items. This solution is especially useful for small-scale farmers.
+
+## Objective & Constraints
+
+There is a need for a fruit plucking bot which is automated, easily portable, has moderate movement speed, is made from eco-friendly materials, and has a facility to store collected items, useful for small-scale farmers.
+
+# NEED STATEMENT
 
 There is a need for a fruit plucking bot which is automated, easily portable, has moderate movement speed, made from ecofriendly objects & has a facility to store collected items, useful for small scale farmers. The movement of the arm will be approximately 180°, whose dimensions will be 25×30×40 cm, the bot is confined to work on even terrains and the budget for making the prototype will be up to Rs5000. The bot will be able to detect obstacles, it will be able to pluck fruit of different sizes, the arm of the bot will be adjusted according to the size of the fruit, the bot's mechanism will be to hold the fruit using the gripper at the edge and pluck the target.
 
